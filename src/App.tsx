@@ -15,13 +15,13 @@ import { dataProvider } from "./providers/data";
 import { BookOpen, Home } from "lucide-react";
 
 {
-  /* pages */
+  /* ==================  pages ============= */
 }
-import Dashboard from "./pages/Dashboard";
+import Dashboard from "./pages/dashboard";
 import SubjectsList from "./pages/subjects/list";
+import SubjectsCreate from "./pages/subjects/create";
 
 import { Layout } from "./components/refine-ui/layout/layout";
-import SubjectsCreate from "./pages/subjects/create";
 
 function App() {
   return (
